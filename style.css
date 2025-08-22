@@ -1,0 +1,570 @@
+@font-face {
+    font-family: 'Gilroy';
+    src: url('fonts/gilroy-bold/Gilroy-Medium.ttf') format('woff2'),
+         url('fonts/gilroy-bold/Gilroy-Bold.ttf') format('woff'),
+        
+}
+@font-face {
+    font-family: 'speeday';
+    src: url('fonts/speeday/Speeday-Regular-FFP.ttf') format('woff2'),
+         url('fonts/speeday/Speeday-Bold-FFP.ttf') format('woff'),
+        
+}
+@font-face {
+    font-family: 'speed-freaks';
+    src: url('fonts/speed_freaks/Speed\ Freaks\ Italic.otf') format('woff2'),
+         url('fonts/speed_freaks/Speed\ Freaks.otf') format('woff'),
+        
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General Font */
+body {
+  font-family: 'Gilroy', sans-serif;
+}
+
+/* Header and Navbar */
+header {
+  background-color: #4F4090;
+}
+
+.navbar {
+  background-color: #4F4090;
+  height: 80px;
+}
+
+.navbar-brand img {
+  height: 60px;
+}
+
+/* Menu Links */
+.navbar-nav .nav-link {
+  color: white !important;
+  font-weight: 300;
+  font-family: 'speeday';
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+ 
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  color: #6EB5F4 !important;
+}
+
+/* Contact Block */
+.contact-block {
+  background-color: #9386E0;
+  color: #000;
+  height: 80px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+}
+
+.contact-block img {
+  width: 25px;
+  margin-bottom: 8px;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.text {
+  line-height: 15px;
+  font-size: 12px;
+}
+
+/* Vertical White Line FULL HEIGHT */
+.vertical-line {
+  width: 1px;
+  height: 100%;
+  background-color: white;
+}
+
+/* Custom Toggler Icon */
+.custom-toggler {
+  border-color: white;
+}
+
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+
+  /* Menu items centered when collapsed */
+  .navbar-collapse {
+    background-color: #452B8F;
+    padding: 20px 0;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 16px;
+  }
+
+  /* Hide contact block */
+  .contact-block {
+    display: none;
+  }
+}
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background-color: #452B8F;
+    width: 100vw;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    z-index: 999;
+    padding: 20px 15px; /* 15px left and right */
+  }
+
+  .navbar-nav {
+    flex-direction: column; /* vertical stack */
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 16px;
+    width: 100%; /* make links full width */
+    padding: 10px 0; /* vertical spacing */
+    text-align: left; /* text aligned left inside link */
+    
+  }
+
+  .contact-block {
+    display: none;
+  }
+}
+
+/* landing image-icons styling */
+.social-icons-fixed {
+  position: fixed;
+  top: 50%;                     /* Center vertically */
+  right: 10px;                   /* Distance from right edge */
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: white;
+  padding: 6px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+}
+
+.social-icons-fixed img {
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.social-icons-fixed img:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) { /* Tablets */
+  .social-icons-fixed img {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (max-width: 576px) { /* Mobile */
+  .social-icons-fixed {
+    right: 20px; /* Reduce right space */
+    padding: 4px;
+    gap: 6px;
+  }
+  .social-icons-fixed img {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+
+
+
+
+/* main-content styling */
+.heading-summary{
+  font-family: 'speeday';
+  font-weight: 500;
+  color:#533F95;
+}
+.heading-paragraph{
+  color: #3B6CB2;
+}
+.quote{
+  color: #256EBA;
+  border-bottom: 1px solid #7387C3;
+  border-top: 1px solid #7387C3;
+  display: inline-block;
+  padding: 5px;
+  font-weight: bold;
+}
+.landing-img{
+  margin-top: 100px;
+  position: relative;
+
+}
+.landing-img-icons{
+  position: absolute;
+  right: 25px;
+  top:225px;
+  background-color: aliceblue;
+  box-shadow: -3px 0px 8px rgba(0, 0,0, 0.2);
+  
+}
+
+ /* Card Styling */
+    .card {
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.011);
+      transition: all 0.3s ease-in-out;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      max-width: 350px;
+      margin: auto;
+      border-radius: 5px;
+      
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .card-title {
+      font-weight: bold;
+      color: #453A87;
+    }
+
+    .horizontal-line {
+      width: 106px;
+      border: none;
+      border-top: 2px solid #9BE1FC;
+      padding: 5px 10px 6px 10px;
+    }
+
+    .card-body {
+      color: #3B6CB2;
+      font-size: 14px;
+      flex-grow: 1;
+    }
+
+.total-teams{
+  border-top: 2px solid #808EC3;
+  border-bottom: 2px solid #808EC3;
+  
+  
+}
+
+ .team-number {
+    font-size: 50px;
+    font-weight:bolder ;
+    color: #5B68F1;
+    letter-spacing: 1px;
+    line-height: 1;
+ }
+
+.view-more {
+  background-color: #523F95;
+  color: white;
+  font-family: 'speeday', sans-serif;
+  border: none;
+  padding: 10px 20px;
+  font-size: 12px;
+  border-radius: 25px;
+  font-weight:500;
+  text-transform: uppercase;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.view-more:hover {
+  background-color: #3e2f7f;
+  transform: scale(1.05);
+}
+
+/* featured-service-card-styling */
+
+  .card-body h1 {
+      font-family: 'speeday', sans-serif;
+      font-weight:bold;
+      color: #3E6DB2;
+    }
+
+    .card {
+      box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease-in-out;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      max-width: 350px;
+      margin: auto;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .card-title {
+      font-weight: bold;
+      font-family: 'speeday';
+      color: #453A87;
+    }
+
+    .horizontal-line {
+      width: 106px;
+      border: none;
+      border-top: 2px solid #9BE1FC;
+      padding: 5px 10px 6px 10px;
+    }
+
+    .card-body {
+      color: #3B6CB2;
+      font-size: 14px;
+      flex-grow: 1;
+    }
+
+    .pagination-controls {
+      font-weight: lighter;
+      color: #3E6DB2;
+      
+      font-size: 20px;
+      cursor: pointer;
+      
+    }
+
+    .pagination-controls span {
+      margin: 0 10px;
+      color: #3E6DB2;
+    }
+
+    .pagination-controls .active-page {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 576px) {
+      .card {
+        max-width: 100%;
+      }
+    } 
+
+
+.carousel-wrapper {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+
+.carousel-slide {
+  flex: 0 0 80%;
+  margin-right: 20px;
+}
+
+.carousel-content {
+  display: flex;
+  background-color: #EEF2FF;
+  padding: 20px;
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+
+.carousel-content img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: cover;
+  flex: 1 1 40%;
+}
+
+.testimonial-text {
+  flex: 1 1 60%;
+  padding: 20px;
+}
+
+.testimonial-text p {
+  color: #3B6CB2;
+  margin-bottom: 20px;
+  margin-top: 70px;
+  margin-left: 20px;
+}
+
+
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 30px;
+  background-color: rgba(238, 232, 232,0.1);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 5px;
+}
+
+.carousel-btn.prev {
+  left: 10px;
+  margin-top: 70px;
+}
+
+.carousel-btn.next {
+  right: 10px;
+  margin-top: 70px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .carousel-slide {
+    flex: 0 0 90%;
+  }
+  .carousel-content {
+    flex-direction: column;
+    align-items: center;
+  }
+  .testimonial-text {
+    padding: 10px;
+  }
+}
+
+/* Team Section Wrapper */
+.team-carousel-section {
+  padding: 40px 20px;
+  background-color: #f6f7fc;
+  text-align: center;
+}
+
+.team-title {
+  font-size: 28px;
+  color: #3E6DB2;
+  margin-bottom: 30px;
+}
+
+/* Carousel Container */
+.team-carousel-wrapper {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+/* Carousel Row */
+.team-carousel {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Card Styles */
+.team-card {
+  flex: 0 0 25%;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.team-card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+
+.team-card-content {
+  padding: 15px;
+  text-align: left;
+}
+
+.team-card-content h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.team-role {
+  color: #6D8EF7;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.team-card-content p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.team-card-content button {
+  background-color: #523F95;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991px) {
+  .team-card {
+    flex: 0 0 50%;
+  }
+}
+
+@media (max-width: 767px) {
+  .team-card {
+    flex: 0 0 100%;
+  }
+}
+
+    
+/* footer styling */
+footer{
+    background-color: #3E6DB2;
+    font-family: 'Gilroy', sans-serif;
+    font-size: 14px;
+}
+
+
+.copyright{
+    font-size: 14px;
+    border-top: 1px solid rgb(231, 230, 230);
+}
+
+
+
+
+
+
+     
